@@ -1,0 +1,219 @@
+.auth-container {
+  min-height: calc(100vh - 72px);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 3rem 1rem;
+  background: transparent;
+}
+
+.auth-card {
+  width: min(100%, 460px);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-md);
+}
+
+.auth-card h2 {
+  margin-bottom: 1.25rem;
+  color: var(--text-dark);
+  font-size: 1.35rem;
+  line-height: 1.2;
+}
+
+.profile-form,
+.contact-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.form-group {
+  margin: 0;
+}
+
+.form-group label,
+.profile-view .info-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--text-dark);
+  font-size: 0.88rem;
+  font-weight: 750;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text-dark);
+  padding: 0.68rem 0.75rem;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: 2px solid rgba(251, 207, 232, 0.75);
+  border-color: var(--primary-blue);
+}
+
+.submit-btn,
+.edit-btn,
+.back-btn,
+.link-btn {
+  min-height: 40px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 750;
+}
+
+.submit-btn,
+.edit-btn {
+  border: 1px solid var(--primary-blue);
+  background: var(--primary-blue);
+  color: var(--primary-contrast);
+  padding: 0.65rem 1rem;
+}
+
+.auth-card .submit-btn,
+.auth-card .edit-btn,
+.profile-form button[type="submit"] {
+  border-color: var(--primary-blue) !important;
+  background: var(--primary-blue) !important;
+  color: var(--primary-contrast) !important;
+  border-radius: 6px !important;
+}
+
+.auth-card .cancel-btn,
+.auth-card .back-btn {
+  border-color: var(--border) !important;
+  background: var(--surface) !important;
+  color: var(--text-dark) !important;
+  border-radius: 6px !important;
+}
+
+.back-btn,
+.cancel-btn {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-dark);
+  padding: 0.65rem 1rem;
+}
+
+.link-btn {
+  border: 0;
+  background: transparent;
+  color: var(--primary-contrast);
+  padding: 0;
+}
+
+.submit-btn:hover:not(:disabled),
+.edit-btn:hover {
+  background: var(--secondary-dark-blue);
+  border-color: #efc3d9;
+}
+
+.toggle-auth {
+  margin-top: 1rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.success-message,
+.error-message {
+  border-radius: 6px;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.success-message {
+  border: 1px solid #bbf7d0;
+  background: var(--accent-green);
+  color: var(--accent-green-text);
+}
+
+.error-message {
+  border: 1px solid #fecaca;
+  background: var(--danger);
+  color: var(--danger-text);
+}
+
+.profile-view .profile-info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.profile-view .info-group {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface-muted);
+  padding: 0.8rem;
+}
+
+.profile-view .info-group p {
+  color: var(--text-muted);
+  word-break: break-word;
+}
+
+.applications-list {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.application-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  padding: 1rem;
+}
+
+.application-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.application-header h3 {
+  color: var(--text-dark);
+  font-size: 1rem;
+}
+
+.application-details {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.cover-letter {
+  margin-top: 0.75rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.75rem;
+}
+
+@media (max-width: 680px) {
+  .auth-container {
+    padding: 1.5rem 0.75rem;
+  }
+
+  .form-row,
+  .profile-view .profile-info {
+    grid-template-columns: 1fr;
+  }
+}

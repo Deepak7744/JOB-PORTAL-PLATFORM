@@ -1,0 +1,32 @@
+:root {
+  /* Neutral Palette */
+  --text-dark: #2d3748;        /* Deep Charcoal, softer than black */
+  --text-muted: #718096;      /* Cool Gray */
+  --border: #e2e8f0;          /* Subtle Slate border */
+  --surface: #ffffff;
+  --surface-muted: #f7fafc;   /* Very light gray-blue background */
+  
+  /* Subtle Action Colors */
+  --primary-blue: #5a67d8;    /* Muted Indigo - professional but calm */
+  --primary-contrast: #ffffff;
+  --secondary-dark-blue: #4c51bf;
+  
+  /* Status Colors */
+  --accent-green: #dcfce7;
+  --accent-green-text: #15803d;
+  --danger: #fee2e2;
+  --danger-text: #b91c1c;
+  
+  /* Interaction Softness */
+  --focus-ring: rgba(90, 103, 216, 0.1); 
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.02);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
